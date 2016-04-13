@@ -76,12 +76,15 @@ function FileUpload
     return $vars;
 }
 ```
-And **fileupload.html**
+And after Method execution finished, Puko core will automatically search for View file if the controllers extends View. The view is categorized in  **Assets->html->yourcontrollername->yourmethodname.html** 
+Reffer in this example will be **Assets->html->stupidlycasemanager->fileupload.html** and the View file can be like this :
  
 ```HTML
 <html>
 <head>
     <title>{!PageTitle}</title>
+    <!--@css{bootstrap.min,datatable}-->
+    <!--@js{jquery.min,datatable.min}-->
 </head>
 <body>
 {!somekey}
@@ -103,5 +106,7 @@ And **fileupload.html**
 </body>
 </html>
 ```
+
+If you including CSS or javascript in the project, you can store them to **Extensions** folder.
 
 **Example cooming soon.**
