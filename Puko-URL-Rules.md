@@ -36,7 +36,7 @@ class Example extends View
     }
 }
 ```
-localhost/example/4/fileupload/12/1/8 **"ID accepts [0-9] only"**
+localhost/example/4/fileupload/12/1/8 **"vars accepts [0-9] only"**
 ```PHP
 class Example extends View 
 {
