@@ -1,1 +1,0 @@
-Copyright : Didit Velliz 2016
