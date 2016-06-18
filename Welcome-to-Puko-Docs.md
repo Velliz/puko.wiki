@@ -57,9 +57,13 @@ class StupidlyCaseManager extends Service
 ###Functions
 
 If want to display or outputing data whatever its JSON or HTML is done by **return** keywords.
-and function naming rules still same with Camel Case rule to like **FileUpload**
+and function naming rules still same with Camel Case rule to like **FileUpload**.
+Puko also reads your PHP docs command with # key. In this case we added a PageTitle called Upload your file. You can specify {!PageTitle} in the Html view to render the values.
 
 ```PHP
+/**
+ * #PageTitle Upload your file
+ */
 function FileUpload
 {
     $vars = array(
