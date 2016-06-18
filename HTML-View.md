@@ -11,3 +11,19 @@ For data Boilerplates, you can print data returned by Controller class like this
 {!loop} {!value} {/loop} "print value on array"
 {!!condition} {/condition} "blocked condition"
 ```
+
+And from version 9.3 puko also supporting master tempates.
+you can specify a master html in Assets/templates/master/html
+Example :
+```HTML
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{!PageTitle}</title>
+    <!--@css{bootstrap.min,adminlte/AdminLTE.min}-->
+</head>
+<body>
+{CONTENT}
+</body>
+```
+The layout will placed replacing the {CONTENT}.
